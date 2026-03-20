@@ -57,19 +57,20 @@ Vehicle_Detection_And_Tracking/
 ---
 ## Installation
 
-### 1. Clone the repository
+1. Clone the repository
 ```
-git clone <repo-url>
+git clone https://github.com/Hemal-Patil/CodeAlpha_Vehicle_Detection_And_Tracking.git
 cd Vehicle_Detection_And_Tracking
 ```
-### 2. Create and activate virtual environment (recommended)
+
+2. Create and activate virtual environment (recommended)
 ```
 python -m venv venv
 source venv/bin/activate   # Linux/Mac
 venv\Scripts\activate      # Windows
 ```
 
-### 3. Install dependencies:
+3. Install dependencies:
 ```
 pip install -r requirements.txt
 ```
@@ -77,10 +78,10 @@ pip install -r requirements.txt
 ---
 ## Configuration
 
-### YOLOv8 model weights
+1. YOLOv8 model weights
 The model (`yolov8n.pt`) will be automatically downloaded on first run if not already present in models/.
 
-### Input videos
+2. Input videos
 - The repository includes `data/videos/video01.mp4` as default input.
 - To use a different video:
     - Replace `video01.mp4` with your own video using same filename, or
